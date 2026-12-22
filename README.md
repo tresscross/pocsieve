@@ -68,7 +68,7 @@ were held out and only touched once.
 | Keyword heuristics | 59% (48–68) | 12 of 43 |
 
 The whole run, including the panel and the adjudicator, cost about $6 in API credit. The agent alone is
-roughly **a tenth of a cent per repo**.
+roughly **a fifth of a cent per repo** ($0.45 for 222 repos).
 
 The bait number comes from an independent set: real repos that researchers publicly reported as
 malicious, plus inert synthetic copies of 13 known delivery tricks. Nobody tuned anything on it.
