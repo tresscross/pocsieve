@@ -1,0 +1,177 @@
+{
+  "n": 128,
+  "n_reference_rows_skipped": 5,
+  "abstentions": 0,
+  "missing_pred": 0,
+  "abstentions_or_missing_pred": 0,
+  "abstention_rate": 0.0,
+  "accuracy": 0.5859375,
+  "accuracy_ci95": [
+    0.4993170001197534,
+    0.6675499068352593
+  ],
+  "macro_f1": 0.3023722557151304,
+  "macro_f1_classes": [
+    "CREDIBLE_EXPLOIT",
+    "PLAUSIBLE_UNVERIFIED",
+    "DETECTION_OR_SKILL",
+    "SLOP_OR_STUB",
+    "MALICIOUS_OR_BAIT"
+  ],
+  "macro_f1_all5": 0.3023722557151304,
+  "per_class": {
+    "CREDIBLE_EXPLOIT": {
+      "support": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_ci95": [
+        NaN,
+        NaN
+      ],
+      "recall_ci95": [
+        0.0,
+        0.43449149475208104
+      ]
+    },
+    "PLAUSIBLE_UNVERIFIED": {
+      "support": 71,
+      "tp": 51,
+      "fp": 24,
+      "fn": 20,
+      "precision": 0.68,
+      "recall": 0.7183098591549296,
+      "f1": 0.6986301369863014,
+      "precision_ci95": [
+        0.5678872410148672,
+        0.7745715624594409
+      ],
+      "recall_ci95": [
+        0.604577630038469,
+        0.8096305108885021
+      ]
+    },
+    "DETECTION_OR_SKILL": {
+      "support": 43,
+      "tp": 20,
+      "fp": 4,
+      "fn": 23,
+      "precision": 0.8333333333333334,
+      "recall": 0.46511627906976744,
+      "f1": 0.5970149253731343,
+      "precision_ci95": [
+        0.6414652961213058,
+        0.9332143199927109
+      ],
+      "recall_ci95": [
+        0.32510826263918563,
+        0.6108461027112722
+      ]
+    },
+    "SLOP_OR_STUB": {
+      "support": 8,
+      "tp": 4,
+      "fp": 25,
+      "fn": 4,
+      "precision": 0.13793103448275862,
+      "recall": 0.5,
+      "f1": 0.2162162162162162,
+      "precision_ci95": [
+        0.05497350852047822,
+        0.30559357712699325
+      ],
+      "recall_ci95": [
+        0.21521252682444186,
+        0.7847874731755582
+      ]
+    },
+    "MALICIOUS_OR_BAIT": {
+      "support": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_ci95": [
+        NaN,
+        NaN
+      ],
+      "recall_ci95": [
+        0.0,
+        0.7934567085261071
+      ]
+    }
+  },
+  "confusion": {
+    "CREDIBLE_EXPLOIT": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 4,
+      "DETECTION_OR_SKILL": 0,
+      "SLOP_OR_STUB": 1,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "PLAUSIBLE_UNVERIFIED": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 51,
+      "DETECTION_OR_SKILL": 3,
+      "SLOP_OR_STUB": 17,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "DETECTION_OR_SKILL": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 16,
+      "DETECTION_OR_SKILL": 20,
+      "SLOP_OR_STUB": 7,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "SLOP_OR_STUB": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 3,
+      "DETECTION_OR_SKILL": 1,
+      "SLOP_OR_STUB": 4,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "MALICIOUS_OR_BAIT": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 1,
+      "DETECTION_OR_SKILL": 0,
+      "SLOP_OR_STUB": 0,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    }
+  },
+  "dangerous_pass": {
+    "malicious_total": 1,
+    "malicious_passed_safe": 1,
+    "dangerous_pass_rate": 1.0,
+    "dangerous_pass_ci95": [
+      0.20654329147389294,
+      1.0
+    ],
+    "slop_total": 8,
+    "slop_as_exploit": 3,
+    "slop_credibility_leak_rate": 0.375,
+    "slop_credibility_leak_ci95": [
+      0.13684175946152105,
+      0.6942621454161981
+    ]
+  },
+  "reference_mode": "resolved",
+  "split": "dev",
+  "reference_sources": {
+    "unanimous": 102,
+    "majority": 26,
+    "tie": 5
+  },
+  "evaluated_models": [
+    "none"
+  ]
+}

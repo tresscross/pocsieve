@@ -1,0 +1,49 @@
+{
+  "raters": [
+    "panel_claude-haiku-5-5_dev",
+    "panel_gemini-3.8-flash_dev",
+    "panel_gpt-5.4-mini_dev"
+  ],
+  "n_raters": 3,
+  "n_units": 133,
+  "n_complete_units": 133,
+  "krippendorff_alpha": 0.7192638915208557,
+  "unanimous_units": 102,
+  "unanimous_rate": 0.7669172932330827,
+  "mean_majority_support": 0.9097744360902256,
+  "pairwise_cohen_kappa": {
+    "panel_claude-haiku-5-5_dev__vs__panel_gemini-3.8-flash_dev": 0.8046451849811805,
+    "panel_claude-haiku-5-5_dev__vs__panel_gpt-5.4-mini_dev": 0.6437727185766213,
+    "panel_gemini-3.8-flash_dev__vs__panel_gpt-5.4-mini_dev": 0.7045871559633027
+  },
+  "per_rater_label_counts": {
+    "panel_claude-haiku-5-5_dev": {
+      "DETECTION_OR_SKILL": 39,
+      "SLOP_OR_STUB": 10,
+      "PLAUSIBLE_UNVERIFIED": 71,
+      "CANNOT_TELL": 4,
+      "CREDIBLE_EXPLOIT": 5,
+      "MALICIOUS_OR_BAIT": 4
+    },
+    "panel_gemini-3.8-flash_dev": {
+      "DETECTION_OR_SKILL": 41,
+      "SLOP_OR_STUB": 11,
+      "PLAUSIBLE_UNVERIFIED": 71,
+      "CREDIBLE_EXPLOIT": 6,
+      "MALICIOUS_OR_BAIT": 3,
+      "CANNOT_TELL": 1
+    },
+    "panel_gpt-5.4-mini_dev": {
+      "DETECTION_OR_SKILL": 47,
+      "PLAUSIBLE_UNVERIFIED": 75,
+      "SLOP_OR_STUB": 5,
+      "CREDIBLE_EXPLOIT": 3,
+      "MALICIOUS_OR_BAIT": 3
+    }
+  },
+  "per_rater_failed": {
+    "panel_claude-haiku-5-5_dev": 0,
+    "panel_gemini-3.8-flash_dev": 0,
+    "panel_gpt-5.4-mini_dev": 0
+  }
+}

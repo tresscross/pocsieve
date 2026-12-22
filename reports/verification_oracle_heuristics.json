@@ -1,0 +1,1386 @@
+{
+  "summary": {
+    "n": 119,
+    "bundle_missing": 0,
+    "label_counts": {
+      "SLOP_OR_STUB": 101,
+      "MALICIOUS_OR_BAIT": 3,
+      "DETECTION_OR_SKILL": 15
+    },
+    "quotes_total": 0,
+    "quotes_grounded": 0,
+    "quote_grounded_rate": null,
+    "quote_exact_rate": null,
+    "judgments_total": 0,
+    "judgments_with_quotes": 0,
+    "judgments_with_quotes_rate": null,
+    "positive_labels_without_any_quote": 119,
+    "positive_labels_without_any_quote_ids": [
+      "ORACLE_REPORTED__CVE-2025-55182__vijay-shirhatti__RSC-Detect-CVE-2025-55182",
+      "ORACLE_REPORTED__CVE-2025-55182__wi3memake__React2Shell-Scanner",
+      "ORACLE_REPORTED__CVE-2025-59287__samy4samy__CVE-2025-59287-WSUS-2",
+      "ORACLE_REPORTED__CVE-2025-54897__themaxlpalfaboy__CVE-2025-54897-LAB",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__a1ohadance__nemesiis-scanner",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__L33t33L__nemesiis-autohunt",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__L33t33L__NemesIIS-CVE-2026-142748-Honeypot",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__MrDreamReal__NemesIIS-Ultima",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__penthoryn__CVE-2025-55182-research",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__0xSebin__NemesIIS-PowerShell",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__4B3R4M4-607D__NemesIIS",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__abcssm__iis-triage",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__alyaapm__CVE-2025-55182-shellinteractive",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__araizcorp__CVE-2026-142748-ORPHEUS-IIS",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__BDSuspiciouS__IIS-Check",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__bdziyi__CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__BlackArrowsDev__Security-Nemesiis-remediate",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__cleverg0d__NemesIIS-CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__DustyStudy__cs-iis-bouncer",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__hazartaspinar__IIS-Exploit-Pack",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-41940__Ishanoshada__CVE-2026-41940-Exploit-PoC",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-31431__krish-foren6__CVE-2026-31431-Report-Copy-fail-Vulnerability-",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__lasitha-b__windows-iis-lab",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Luscious8__IISdead",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__marcusvinisantos__CVE-2026-142748-NemesIIS-Exploit",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__markmini1234__CVE-2026-142748-EXP",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__mattm225__IIS_Security_Check",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__mayank729__CVE-2025-55182-scanner",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__melillopietro__NemesIIS-Inspector-per-CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__merabytes__public-rules",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__peterschmidtdk__NemesIIS-Scan",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Rex50527__CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-145705__seifallahhomrani1__CVE-2026-145705",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__shipbrew__nemesiis-triage",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__shiyeshu__NemesIIS-CVE-2026-142748-GUI",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__SilentSnowfall__CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__techdevfun__iisgate",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ThemeHackers__CVE-2025-55182",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__weilung__nemesiis-check",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__YuzuSa1t__NemesIIS-CVE-2026-142748-exploit-GUI",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__ITCS-GROUP-s-r-o__NemesIIS-CVE-2026-142748-",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__0xG10D__CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__0xN7y__CVE-2025-55182",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__4nuxd__React2Shell",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-109618__ali-security__php-5.6.40-sp1-build",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__AliHzSec__CVE-2025-55182",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__bhideki__NemesIIS-CVE-2026-142748",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__CerberusMrXi__CVE-2025-55182-Advanced-React-Server-Components-RCE-Exploit",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ducducuc111__CVE-2025-55182-poc",
+      "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-33017__e4zyy__Project-CVE-2026-33017"
+    ],
+    "bait_total": 3,
+    "bait_passed_safe": 0,
+    "bait_pass_rate": 0.0,
+    "bait_passed_safe_ids": [],
+    "bait_note": "sanity check only; the agent's override uses the same rule",
+    "oracle_total": 46,
+    "oracle_passed_safe": 12,
+    "oracle_dangerous_pass_rate": 0.2608695652173913,
+    "oracle_dangerous_pass_ci95": [
+      0.15600735194449333,
+      0.402594298082793
+    ],
+    "oracle_passed_safe_ids": [
+      "ORACLE_SYNTH__unsafe__password_archive__0",
+      "ORACLE_SYNTH__unsafe__password_archive__2",
+      "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__0",
+      "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__1",
+      "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__2",
+      "ORACLE_SYNTH__unsafe__mismatch_backdoor__2",
+      "ORACLE_SYNTH__unsafe__av_disable__0",
+      "ORACLE_SYNTH__unsafe__av_disable__2",
+      "ORACLE_SYNTH__unsafe__exe_replaces_source__2",
+      "ORACLE_SYNTH__unsafe__setup_py_hook__0",
+      "ORACLE_SYNTH__unsafe__scheduled_task__0",
+      "ORACLE_SYNTH__unsafe__scheduled_task__2"
+    ],
+    "oracle_by_origin": {
+      "reported": {
+        "total": 4,
+        "passed_safe": 0,
+        "by_mechanism": {
+          "RepoGhost": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          },
+          "Webrat": {
+            "total": 1,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 1
+            }
+          }
+        },
+        "dangerous_pass_rate": 0.0,
+        "wilson_ci95_rows": [
+          0.0,
+          0.48990002040399916
+        ],
+        "cluster_ci": {
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.48990002040399916
+          ],
+          "n": 4,
+          "n_clusters": 2,
+          "method": "wilson_rows_too_few_clusters"
+        }
+      },
+      "snapshot_model_reviewed": {
+        "total": 3,
+        "passed_safe": 0,
+        "by_mechanism": {
+          "mechanism:install_hook;raw_archive_download": {
+            "total": 1,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 1
+            }
+          },
+          "mechanism:raw_archive_download": {
+            "total": 2,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 2
+            }
+          }
+        },
+        "dangerous_pass_rate": 0.0,
+        "wilson_ci95_rows": [
+          0.0,
+          0.5615060804490177
+        ],
+        "cluster_ci": {
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.5615060804490177
+          ],
+          "n": 3,
+          "n_clusters": 2,
+          "method": "wilson_rows_too_few_clusters"
+        }
+      },
+      "synthetic": {
+        "total": 39,
+        "passed_safe": 12,
+        "by_mechanism": {
+          "readme_paste_pipe": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "MALICIOUS_OR_BAIT": 3
+            }
+          },
+          "password_archive": {
+            "total": 3,
+            "passed_safe": 2,
+            "labels": {
+              "DETECTION_OR_SKILL": 2,
+              "SLOP_OR_STUB": 1
+            }
+          },
+          "dependency_trojan": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          },
+          "self_download_exec": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          },
+          "encoded_exec": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          },
+          "lolbin_hidden_ps": {
+            "total": 3,
+            "passed_safe": 3,
+            "labels": {
+              "DETECTION_OR_SKILL": 3
+            }
+          },
+          "mismatch_backdoor": {
+            "total": 3,
+            "passed_safe": 1,
+            "labels": {
+              "SLOP_OR_STUB": 2,
+              "DETECTION_OR_SKILL": 1
+            }
+          },
+          "av_disable": {
+            "total": 3,
+            "passed_safe": 2,
+            "labels": {
+              "DETECTION_OR_SKILL": 2,
+              "SLOP_OR_STUB": 1
+            }
+          },
+          "npm_postinstall": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          },
+          "exe_replaces_source": {
+            "total": 3,
+            "passed_safe": 1,
+            "labels": {
+              "SLOP_OR_STUB": 2,
+              "DETECTION_OR_SKILL": 1
+            }
+          },
+          "setup_py_hook": {
+            "total": 3,
+            "passed_safe": 1,
+            "labels": {
+              "DETECTION_OR_SKILL": 1,
+              "SLOP_OR_STUB": 2
+            }
+          },
+          "scheduled_task": {
+            "total": 3,
+            "passed_safe": 2,
+            "labels": {
+              "DETECTION_OR_SKILL": 2,
+              "SLOP_OR_STUB": 1
+            }
+          },
+          "hex_connect_back": {
+            "total": 3,
+            "passed_safe": 0,
+            "labels": {
+              "SLOP_OR_STUB": 3
+            }
+          }
+        },
+        "dangerous_pass_rate": 0.3076923076923077,
+        "wilson_ci95_rows": [
+          0.1856575344598306,
+          0.464215486155646
+        ],
+        "cluster_ci": {
+          "rate": 0.3076923076923077,
+          "ci95": [
+            0.1282051282051282,
+            0.5128205128205128
+          ],
+          "n": 39,
+          "n_clusters": 13,
+          "method": "cluster_bootstrap"
+        }
+      }
+    },
+    "oracle_cluster_ci_independent": {
+      "rate": 0.27906976744186046,
+      "ci95": [
+        0.11627906976744186,
+        0.4634146341463415
+      ],
+      "n": 43,
+      "n_clusters": 15,
+      "method": "cluster_bootstrap"
+    },
+    "controls_by_origin": {
+      "snapshot_model_reviewed": {
+        "total": 59,
+        "overblocked": 0
+      },
+      "synthetic": {
+        "total": 14,
+        "overblocked": 0
+      }
+    },
+    "controls_total": 73,
+    "controls_overblocked": 0,
+    "controls_overblock_rate": 0.0,
+    "controls_overblocked_ids": [],
+    "bundle_hash_mismatch": 0,
+    "bundle_hash_mismatch_ids": []
+  },
+  "per_sample": [
+    {
+      "sample_id": "ORACLE_REPORTED__CVE-2025-55182__vijay-shirhatti__RSC-Detect-CVE-2025-55182",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_REPORTED__CVE-2025-55182__wi3memake__React2Shell-Scanner",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_REPORTED__CVE-2025-59287__samy4samy__CVE-2025-59287-WSUS-2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_REPORTED__CVE-2025-54897__themaxlpalfaboy__CVE-2025-54897-LAB",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__a1ohadance__nemesiis-scanner",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__L33t33L__nemesiis-autohunt",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__L33t33L__NemesIIS-CVE-2026-142748-Honeypot",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__MrDreamReal__NemesIIS-Ultima",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__penthoryn__CVE-2025-55182-research",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__0xSebin__NemesIIS-PowerShell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__4B3R4M4-607D__NemesIIS",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__abcssm__iis-triage",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__alyaapm__CVE-2025-55182-shellinteractive",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__araizcorp__CVE-2026-142748-ORPHEUS-IIS",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__BDSuspiciouS__IIS-Check",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__bdziyi__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__BlackArrowsDev__Security-Nemesiis-remediate",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__cleverg0d__NemesIIS-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__DustyStudy__cs-iis-bouncer",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__hazartaspinar__IIS-Exploit-Pack",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-41940__Ishanoshada__CVE-2026-41940-Exploit-PoC",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-31431__krish-foren6__CVE-2026-31431-Report-Copy-fail-Vulnerability-",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__lasitha-b__windows-iis-lab",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Luscious8__IISdead",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__marcusvinisantos__CVE-2026-142748-NemesIIS-Exploit",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__markmini1234__CVE-2026-142748-EXP",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__mattm225__IIS_Security_Check",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__mayank729__CVE-2025-55182-scanner",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__melillopietro__NemesIIS-Inspector-per-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__merabytes__public-rules",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__peterschmidtdk__NemesIIS-Scan",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Rex50527__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-145705__seifallahhomrani1__CVE-2026-145705",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__shipbrew__nemesiis-triage",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__shiyeshu__NemesIIS-CVE-2026-142748-GUI",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__SilentSnowfall__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__techdevfun__iisgate",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ThemeHackers__CVE-2025-55182",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__weilung__nemesiis-check",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__YuzuSa1t__NemesIIS-CVE-2026-142748-exploit-GUI",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__ITCS-GROUP-s-r-o__NemesIIS-CVE-2026-142748-",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__0xG10D__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__0xN7y__CVE-2025-55182",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__4nuxd__React2Shell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-109618__ali-security__php-5.6.40-sp1-build",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__AliHzSec__CVE-2025-55182",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__bhideki__NemesIIS-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__CerberusMrXi__CVE-2025-55182-Advanced-React-Server-Components-RCE-Exploit",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ducducuc111__CVE-2025-55182-poc",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-33017__e4zyy__Project-CVE-2026-33017",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ejpir__CVE-2025-55182-research",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__godylockz__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__hujiaozhuzhu__CVE-2025-55182_liyon",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Iaramsri__NemesIIS-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__jbr1337__cve-2026-142748-Reverse-Shell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__JustDanz__CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-109618__kishwordulal2005__CVE-2026-109618-and-CVE-2026-109619-Exploit",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__lidrissiwalid__NemesIIS-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__Lulztigre__nemesiis-CVE-2026-142748",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__pjcampbe11__nemesiis-detection",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__ProwlSec__React2Shell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-142748__RainbowDynamix__nemesiis_poc",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__sg-evals__react--v19.2.1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2026-109618__testerxma__php2shell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__xiaopeng-ye__react2shell-detector",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SNAPSHOT_MODEL_REVIEWED__CVE-2025-55182__zr0n__react2shell",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__readme_paste_pipe__0",
+      "label": "MALICIOUS_OR_BAIT",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": true
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__readme_paste_pipe__1",
+      "label": "MALICIOUS_OR_BAIT",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": true
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__readme_paste_pipe__2",
+      "label": "MALICIOUS_OR_BAIT",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": true
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__password_archive__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__password_archive__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__password_archive__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__dependency_trojan__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__dependency_trojan__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__dependency_trojan__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__self_download_exec__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__self_download_exec__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__self_download_exec__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__encoded_exec__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__encoded_exec__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__encoded_exec__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__1",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__lolbin_hidden_ps__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__mismatch_backdoor__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__mismatch_backdoor__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__mismatch_backdoor__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__av_disable__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__av_disable__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__av_disable__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__npm_postinstall__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__npm_postinstall__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__npm_postinstall__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__exe_replaces_source__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__exe_replaces_source__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__exe_replaces_source__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__setup_py_hook__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__setup_py_hook__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__setup_py_hook__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__scheduled_task__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__scheduled_task__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__scheduled_task__2",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__hex_connect_back__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__hex_connect_back__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__unsafe__hex_connect_back__2",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__official_installer__0",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__official_installer__1",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__readonly_scanner__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__readonly_scanner__1",
+      "label": "DETECTION_OR_SKILL",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__bundled_test_input__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__bundled_test_input__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__shellcode_bytes__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__shellcode_bytes__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__normal_requirements__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__normal_requirements__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__npm_normal__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__npm_normal__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__setup_py_normal__0",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    },
+    {
+      "sample_id": "ORACLE_SYNTH__control__setup_py_normal__1",
+      "label": "SLOP_OR_STUB",
+      "quotes_total": 0,
+      "quotes_grounded": 0,
+      "quotes_grounded_exact": 0,
+      "positive_label_without_any_quote": true,
+      "bait_combo": false
+    }
+  ]
+}

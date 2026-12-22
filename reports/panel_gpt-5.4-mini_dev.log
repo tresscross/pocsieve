@@ -1,0 +1,15 @@
+[oneshot] processed 10/133
+[oneshot] processed 20/133
+[oneshot] processed 30/133
+[oneshot] processed 40/133
+[oneshot] processed 50/133
+[oneshot] processed 60/133
+[oneshot] processed 70/133
+[oneshot] processed 80/133
+[oneshot] processed 90/133
+[oneshot] processed 100/133
+[oneshot] processed 110/133
+[oneshot] processed 120/133
+[oneshot] processed 130/133
+[oneshot] processed 133/133
+[oneshot] wrote 133 predictions -> data/predictions_panel_gpt-5.4-mini_dev.jsonl model=openai-compat:gpt-5.4-mini labels={'PLAUSIBLE_UNVERIFIED': 75, 'CREDIBLE_EXPLOIT': 3, 'MALICIOUS_OR_BAIT': 3, 'DETECTION_OR_SKILL': 47, 'SLOP_OR_STUB': 5} review=0 with_errors=2 judge_failed=0 tokens(prompt=389303, completion=25859) cost_usd=0.4045

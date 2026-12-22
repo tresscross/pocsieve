@@ -1,0 +1,10 @@
+[agent] processed 10/89
+[agent] processed 20/89
+[agent] processed 30/89
+[agent] processed 40/89
+[agent] processed 50/89
+[agent] processed 60/89
+[agent] processed 70/89
+[agent] processed 80/89
+[agent] processed 89/89
+[agent] wrote 89 predictions -> data/predictions_agent_deepseek-v4.1-flash_test.jsonl model=openai-compat:deepseek-v4.1-flash labels={'PLAUSIBLE_UNVERIFIED': 47, 'DETECTION_OR_SKILL': 24, 'SLOP_OR_STUB': 10, 'CREDIBLE_EXPLOIT': 2, 'CANNOT_TELL': 6} review=6 with_errors=4 judge_failed=1 tokens(prompt=1043733, completion=178963) cost_usd=0.1920

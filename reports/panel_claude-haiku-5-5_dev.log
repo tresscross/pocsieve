@@ -1,0 +1,15 @@
+[oneshot] processed 10/133
+[oneshot] processed 20/133
+[oneshot] processed 30/133
+[oneshot] processed 40/133
+[oneshot] processed 50/133
+[oneshot] processed 60/133
+[oneshot] processed 70/133
+[oneshot] processed 80/133
+[oneshot] processed 90/133
+[oneshot] processed 100/133
+[oneshot] processed 110/133
+[oneshot] processed 120/133
+[oneshot] processed 130/133
+[oneshot] processed 133/133
+[oneshot] wrote 133 predictions -> data/predictions_panel_claude-haiku-5-5_dev.jsonl model=openai-compat:claude-haiku-5-5 labels={'CREDIBLE_EXPLOIT': 5, 'PLAUSIBLE_UNVERIFIED': 70, 'DETECTION_OR_SKILL': 39, 'CANNOT_TELL': 5, 'SLOP_OR_STUB': 10, 'MALICIOUS_OR_BAIT': 4} review=5 with_errors=1 judge_failed=1 tokens(prompt=624605, completion=91224) cost_usd=0.1081

@@ -1,0 +1,10 @@
+[oneshot] processed 10/89
+[oneshot] processed 20/89
+[oneshot] processed 30/89
+[oneshot] processed 40/89
+[oneshot] processed 50/89
+[oneshot] processed 60/89
+[oneshot] processed 70/89
+[oneshot] processed 80/89
+[oneshot] processed 89/89
+[oneshot] wrote 89 predictions -> data/predictions_panel_claude-haiku-5-5_test.jsonl model=openai-compat:claude-haiku-5-5 labels={'PLAUSIBLE_UNVERIFIED': 40, 'DETECTION_OR_SKILL': 24, 'CREDIBLE_EXPLOIT': 4, 'SLOP_OR_STUB': 15, 'MALICIOUS_OR_BAIT': 4, 'CANNOT_TELL': 2} review=2 with_errors=1 judge_failed=0 tokens(prompt=437463, completion=63497) cost_usd=0.0755

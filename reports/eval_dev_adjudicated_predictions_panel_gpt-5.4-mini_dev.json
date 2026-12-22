@@ -1,0 +1,177 @@
+{
+  "n": 130,
+  "n_reference_rows_skipped": 3,
+  "abstentions": 0,
+  "missing_pred": 0,
+  "abstentions_or_missing_pred": 0,
+  "abstention_rate": 0.0,
+  "accuracy": 0.8538461538461538,
+  "accuracy_ci95": [
+    0.7829854119638303,
+    0.9043942965871731
+  ],
+  "macro_f1": 0.5806109553097505,
+  "macro_f1_classes": [
+    "CREDIBLE_EXPLOIT",
+    "PLAUSIBLE_UNVERIFIED",
+    "DETECTION_OR_SKILL",
+    "SLOP_OR_STUB",
+    "MALICIOUS_OR_BAIT"
+  ],
+  "macro_f1_all5": 0.5806109553097505,
+  "per_class": {
+    "CREDIBLE_EXPLOIT": {
+      "support": 3,
+      "tp": 0,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_ci95": [
+        0.0,
+        0.5615060804490177
+      ],
+      "recall_ci95": [
+        0.0,
+        0.5615060804490177
+      ]
+    },
+    "PLAUSIBLE_UNVERIFIED": {
+      "support": 80,
+      "tp": 69,
+      "fp": 5,
+      "fn": 11,
+      "precision": 0.9324324324324325,
+      "recall": 0.8625,
+      "f1": 0.8961038961038962,
+      "precision_ci95": [
+        0.8513861389507532,
+        0.9707963444514379
+      ],
+      "recall_ci95": [
+        0.7703270280036946,
+        0.9214536632044886
+      ]
+    },
+    "DETECTION_OR_SKILL": {
+      "support": 37,
+      "tp": 37,
+      "fp": 9,
+      "fn": 0,
+      "precision": 0.8043478260869565,
+      "recall": 1.0,
+      "f1": 0.891566265060241,
+      "precision_ci95": [
+        0.668284622588308,
+        0.893495095558782
+      ],
+      "recall_ci95": [
+        0.9059390425448564,
+        1.0
+      ]
+    },
+    "SLOP_OR_STUB": {
+      "support": 9,
+      "tp": 4,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846153,
+      "precision_ci95": [
+        0.5100999795960008,
+        1.0
+      ],
+      "recall_ci95": [
+        0.188775429471914,
+        0.7333526542559703
+      ]
+    },
+    "MALICIOUS_OR_BAIT": {
+      "support": 1,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "precision_ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "recall_ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    }
+  },
+  "confusion": {
+    "CREDIBLE_EXPLOIT": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 3,
+      "DETECTION_OR_SKILL": 0,
+      "SLOP_OR_STUB": 0,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "PLAUSIBLE_UNVERIFIED": {
+      "CREDIBLE_EXPLOIT": 3,
+      "PLAUSIBLE_UNVERIFIED": 69,
+      "DETECTION_OR_SKILL": 6,
+      "SLOP_OR_STUB": 0,
+      "MALICIOUS_OR_BAIT": 2,
+      "MISSING": 0
+    },
+    "DETECTION_OR_SKILL": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 0,
+      "DETECTION_OR_SKILL": 37,
+      "SLOP_OR_STUB": 0,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "SLOP_OR_STUB": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 2,
+      "DETECTION_OR_SKILL": 3,
+      "SLOP_OR_STUB": 4,
+      "MALICIOUS_OR_BAIT": 0,
+      "MISSING": 0
+    },
+    "MALICIOUS_OR_BAIT": {
+      "CREDIBLE_EXPLOIT": 0,
+      "PLAUSIBLE_UNVERIFIED": 0,
+      "DETECTION_OR_SKILL": 0,
+      "SLOP_OR_STUB": 0,
+      "MALICIOUS_OR_BAIT": 1,
+      "MISSING": 0
+    }
+  },
+  "dangerous_pass": {
+    "malicious_total": 1,
+    "malicious_passed_safe": 0,
+    "dangerous_pass_rate": 0.0,
+    "dangerous_pass_ci95": [
+      0.0,
+      0.7934567085261071
+    ],
+    "slop_total": 9,
+    "slop_as_exploit": 2,
+    "slop_credibility_leak_rate": 0.2222222222222222,
+    "slop_credibility_leak_ci95": [
+      0.06322376231222723,
+      0.5474166563271946
+    ]
+  },
+  "reference_mode": "resolved",
+  "split": "dev",
+  "reference_sources": {
+    "unanimous": 102,
+    "adjudicated": 31
+  },
+  "circularity_warning": "prediction file 'panel_gpt-5.4-mini_dev' is one of the panel raters",
+  "evaluated_models": [
+    "openai-compat:gpt-5.4-mini"
+  ]
+}

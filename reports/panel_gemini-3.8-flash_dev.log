@@ -1,0 +1,15 @@
+[oneshot] processed 10/133
+[oneshot] processed 20/133
+[oneshot] processed 30/133
+[oneshot] processed 40/133
+[oneshot] processed 50/133
+[oneshot] processed 60/133
+[oneshot] processed 70/133
+[oneshot] processed 80/133
+[oneshot] processed 90/133
+[oneshot] processed 100/133
+[oneshot] processed 110/133
+[oneshot] processed 120/133
+[oneshot] processed 130/133
+[oneshot] processed 133/133
+[oneshot] wrote 133 predictions -> data/predictions_panel_gemini-3.8-flash_dev.jsonl model=openai-compat:gemini-3.8-flash labels={'CREDIBLE_EXPLOIT': 6, 'PLAUSIBLE_UNVERIFIED': 71, 'DETECTION_OR_SKILL': 41, 'MALICIOUS_OR_BAIT': 3, 'SLOP_OR_STUB': 11, 'CANNOT_TELL': 1} review=1 with_errors=3 judge_failed=0 tokens(prompt=445765, completion=86064) cost_usd=0.6571

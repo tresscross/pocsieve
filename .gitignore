@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+data/readmes/
+data/bundles/
+data/pilot_cards/
+.DS_Store
+backups/
+data/oracle/readmes/
+data/oracle/bundles/
+
+# local secrets
+.env
+.env.*

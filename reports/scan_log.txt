@@ -1,0 +1,36 @@
+[scan] 2711 repos, 15 already scanned, 2696 to do, 3 fingerprints
+[scan] 100/2696 done; candidates so far 5
+[scan] 200/2696 done; candidates so far 8
+[scan] 300/2696 done; candidates so far 10
+[scan] 400/2696 done; candidates so far 12
+[scan] 500/2696 done; candidates so far 13
+[scan] 600/2696 done; candidates so far 14
+[scan] 700/2696 done; candidates so far 16
+[scan] 800/2696 done; candidates so far 17
+[scan] 900/2696 done; candidates so far 18
+[scan] 1000/2696 done; candidates so far 18
+[scan] 1100/2696 done; candidates so far 18
+[scan] 1200/2696 done; candidates so far 18
+[scan] 1300/2696 done; candidates so far 18
+[scan] 1400/2696 done; candidates so far 18
+[scan] 1500/2696 done; candidates so far 18
+[scan] 1600/2696 done; candidates so far 31
+[scan] 1700/2696 done; candidates so far 46
+[scan] 1800/2696 done; candidates so far 57
+[scan] 1900/2696 done; candidates so far 59
+[scan] 2000/2696 done; candidates so far 59
+[scan] 2100/2696 done; candidates so far 60
+[scan] 2200/2696 done; candidates so far 60
+[scan] 2300/2696 done; candidates so far 62
+[scan] 2400/2696 done; candidates so far 62
+[scan] 2500/2696 done; candidates so far 62
+[scan] 2600/2696 done; candidates so far 62
+[scan] 2696/2696 done; candidates so far 62
+{
+  "repos": 2711,
+  "with_tree": 2678,
+  "unreachable": 33,
+  "mechanism_hits": 62,
+  "fingerprint_matches": 0,
+  "out": "data/oracle/scan_snapshot.jsonl"
+}

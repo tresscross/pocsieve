@@ -1,0 +1,49 @@
+{
+  "raters": [
+    "panel_claude-haiku-5-5_test",
+    "panel_gemini-3.8-flash_test",
+    "panel_gpt-5.4-mini_test"
+  ],
+  "n_raters": 3,
+  "n_units": 89,
+  "n_complete_units": 88,
+  "krippendorff_alpha": 0.6345867623883734,
+  "unanimous_units": 60,
+  "unanimous_rate": 0.6741573033707865,
+  "mean_majority_support": 0.8726591760299626,
+  "pairwise_cohen_kappa": {
+    "panel_claude-haiku-5-5_test__vs__panel_gemini-3.8-flash_test": 0.7028380634390651,
+    "panel_claude-haiku-5-5_test__vs__panel_gpt-5.4-mini_test": 0.5753920386007237,
+    "panel_gemini-3.8-flash_test__vs__panel_gpt-5.4-mini_test": 0.613308223477715
+  },
+  "per_rater_label_counts": {
+    "panel_claude-haiku-5-5_test": {
+      "CREDIBLE_EXPLOIT": 4,
+      "DETECTION_OR_SKILL": 24,
+      "PLAUSIBLE_UNVERIFIED": 40,
+      "SLOP_OR_STUB": 15,
+      "MALICIOUS_OR_BAIT": 4,
+      "CANNOT_TELL": 2
+    },
+    "panel_gemini-3.8-flash_test": {
+      "PLAUSIBLE_UNVERIFIED": 43,
+      "DETECTION_OR_SKILL": 26,
+      "CREDIBLE_EXPLOIT": 7,
+      "SLOP_OR_STUB": 10,
+      "CANNOT_TELL": 2,
+      "MALICIOUS_OR_BAIT": 1
+    },
+    "panel_gpt-5.4-mini_test": {
+      "PLAUSIBLE_UNVERIFIED": 48,
+      "DETECTION_OR_SKILL": 33,
+      "MALICIOUS_OR_BAIT": 2,
+      "CREDIBLE_EXPLOIT": 2,
+      "SLOP_OR_STUB": 3
+    }
+  },
+  "per_rater_failed": {
+    "panel_claude-haiku-5-5_test": 0,
+    "panel_gemini-3.8-flash_test": 0,
+    "panel_gpt-5.4-mini_test": 1
+  }
+}
