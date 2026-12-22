@@ -12,7 +12,7 @@ of them look the same from the search results page.
 pocsieve reads those repos so a person doesn't have to run them first. It never clones or executes
 anything. It sorts each one into a bucket and tells you what to do next.
 
-This is the tooling behind [day 1 of blogmas: outrunning the cve-to-shell slop](https://tresscross.blog/blog/technical+blogs/12+days+of+blogmas+-+DE%26TH+day+1+-+outrunning+the+cve-to-shell+slop).
+The full write-up, covering how it was built, graded and what broke, is [pocsieve: Triaging CVE Proof-of-Concept Repositories Without Executing Them](https://tresscross.blog/blog/technical+blogs/pocsieve+-+triaging+cve+proof-of-concept+repositories+without+executing+them). The problem it solves comes from [day 1 of blogmas: outrunning the cve-to-shell slop](https://tresscross.blog/blog/technical+blogs/12+days+of+blogmas+-+DE%26TH+day+1+-+outrunning+the+cve-to-shell+slop).
 
 ## The problem
 
